@@ -1,0 +1,158 @@
+[
+  {
+    "id": "PI01",
+    "title": "Flow",
+    "category": "Automation",
+    "icon": "workflow",
+    "description": "Capture a routine in your browser or desktop and turn it into a step by step guide a teammate can follow.",
+    "tags": [
+      "Browser",
+      "Playbooks"
+    ],
+    "url": "https://github.com/PurpleIndustriesAI/Flow",
+    "kind": "Source code"
+  },
+  {
+    "id": "PI02",
+    "title": "Core Bot",
+    "category": "AI tools",
+    "icon": "layers",
+    "description": "Run AI agents on your own Windows hardware with a local model server and a record of each task.",
+    "tags": [
+      "Local AI",
+      "Windows"
+    ],
+    "url": "https://github.com/PurpleIndustriesAI/Core_Bot",
+    "kind": "Developer preview"
+  },
+  {
+    "id": "PI03",
+    "title": "ML Stack Lab",
+    "category": "Learning",
+    "icon": "chart",
+    "description": "Practice the path from a Python dataset to a deployed model with guided exercises and original questions.",
+    "tags": [
+      "Machine learning",
+      "AWS"
+    ],
+    "url": "https://mlstudy.purpleindustries.us/",
+    "kind": "Live lab"
+  },
+  {
+    "id": "PI04",
+    "title": "New Recycling",
+    "category": "Websites",
+    "icon": "recycle",
+    "description": "An industrial recycling site that lets facilities teams request bulk pickup and review data destruction procedures.",
+    "tags": [
+      "Technical SEO",
+      "Intake"
+    ],
+    "url": "https://new-recycling.com/",
+    "kind": "Client website"
+  },
+  {
+    "id": "PI05",
+    "title": "Lavender Gradient",
+    "category": "Websites",
+    "icon": "bag",
+    "description": "An apparel store that connects product choices and checkout to printing and fulfillment for each order.",
+    "tags": [
+      "Commerce",
+      "Checkout"
+    ],
+    "url": "https://lavendergradient.com/",
+    "kind": "Client website"
+  },
+  {
+    "id": "PI06",
+    "title": "Learn Electrical",
+    "category": "Learning",
+    "icon": "bolt",
+    "description": "Trace a circuit from source to load, explore a motor branch and test your understanding in a virtual lab.",
+    "tags": [
+      "Simulation",
+      "Electronics"
+    ],
+    "url": "https://purpleindustries.us/learnelectrical/",
+    "kind": "Live lab"
+  },
+  {
+    "id": "PI07",
+    "title": "Video Search",
+    "category": "AI tools",
+    "icon": "play",
+    "description": "Find the moment you remember in a video. Match phrases across transcript lines and check the timestamp.",
+    "tags": [
+      "Search",
+      "Transcripts"
+    ],
+    "url": "https://github.com/PurpleIndustriesAI/Video_Search",
+    "kind": "Developer preview"
+  },
+  {
+    "id": "PI08",
+    "title": "AI Call Notes",
+    "category": "AI tools",
+    "icon": "wave",
+    "description": "Turn recordings made with consent into a searchable archive with summaries and action items on your device.",
+    "tags": [
+      "Audio",
+      "Transcription"
+    ],
+    "url": "https://github.com/PurpleIndustriesAI/AI_Call_Notes_Public",
+    "kind": "Source code"
+  },
+  {
+    "id": "PI09",
+    "title": "Resume Lab",
+    "category": "Automation",
+    "icon": "doc",
+    "description": "Match approved experience to a job description, review the evidence behind each claim and export a résumé.",
+    "tags": [
+      "Documents",
+      "Browser"
+    ],
+    "url": "https://github.com/PurpleIndustriesAI/Resume_Lab",
+    "kind": "Source code"
+  },
+  {
+    "id": "PI10",
+    "title": "Auth Sentinel Core",
+    "category": "Automation",
+    "icon": "shield",
+    "description": "See which tool wants to make a change, why it needs approval and the exact script it proposes to run on Windows.",
+    "tags": [
+      "Approvals",
+      "Windows"
+    ],
+    "url": "https://github.com/PurpleIndustriesAI/Auth_Sentinel_Core",
+    "kind": "Source code"
+  },
+  {
+    "id": "PI11",
+    "title": "Decision Core",
+    "category": "AI tools",
+    "icon": "fork",
+    "description": "Explore how a fixed set of allowed answers changes an AI decision. Compare the evidence in offline evaluations.",
+    "tags": [
+      "Evaluation",
+      "Research"
+    ],
+    "url": "https://github.com/PurpleIndustriesAI/Decision_Core",
+    "kind": "Research"
+  },
+  {
+    "id": "PI12",
+    "title": "AI Prose",
+    "category": "Learning",
+    "icon": "pen",
+    "description": "Use worked examples and a review checklist to write clearer documentation, release notes and support replies.",
+    "tags": [
+      "Writing",
+      "Documentation"
+    ],
+    "url": "https://github.com/PurpleIndustriesAI/AI_Prose",
+    "kind": "Guide"
+  }
+]
