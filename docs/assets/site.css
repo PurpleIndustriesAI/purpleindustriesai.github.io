@@ -26,7 +26,7 @@ nav a:hover,footer a:hover,.services a:hover{color:var(--accent)}
 .primary:hover{background:#733fdf;border-color:#b795fc}
 .secondary svg{width:20px;height:20px}
 .menu{display:none}
-.hero{position:relative;overflow:hidden;border-bottom:var(--line);background:radial-gradient(ellipse 52% 90% at 75% 50%,#24143e70,transparent 82%),linear-gradient(110deg,#0b0a11,var(--bg))}
+.hero{isolation:isolate;position:relative;overflow:hidden;border-bottom:var(--line);background:radial-gradient(ellipse 52% 90% at 75% 50%,#24143e70,transparent 82%),linear-gradient(110deg,#0b0a11,var(--bg))}
 .stage{position:relative;display:flex;align-items:center;min-height:clamp(500px,42vw,630px);padding:76px 0}
 .intro{position:relative;z-index:1;max-width:63%}
 p,h1,h2,h3{margin:0}
@@ -38,8 +38,8 @@ h1{font-size:clamp(50px,5.92vw,82px);letter-spacing:-.067em;line-height:1.04}
 h1 span{background:linear-gradient(100deg,#d1b8ff 4%,#b58aff 57%,#9d70fa);background-clip:text;color:transparent}
 .lead{font-size:clamp(18px,1.42vw,21px);line-height:1.57;letter-spacing:-.014em;color:#c1bfce;margin:24px 0 34px;max-width:min(92%,510px)}
 .actions{gap:14px;flex-wrap:wrap}
-.art{position:absolute;right:-2.5%;width:46%;top:50%;transform:translateY(-50%);aspect-ratio:1;isolation:isolate;pointer-events:none}
-.art img{display:block;width:100%;height:auto;position:relative;mix-blend-mode:screen}
+.art{position:absolute;right:-2.5%;width:46%;top:50%;transform:translateY(-50%);aspect-ratio:1;mix-blend-mode:screen;pointer-events:none}
+.art img{display:block;width:100%;height:auto;position:relative;mix-blend-mode:screen;mask-image:radial-gradient(ellipse closest-side,black 86%,transparent 99%)}
 .art:before,.gridlines{content:"";position:absolute;inset:-15%}
 .art:before{background:radial-gradient(ellipse closest-side,#6721cf4f,#5b19c623 56%,transparent 94%)}
 .gridlines{background-image:linear-gradient(90deg,#ad99df15 1px,transparent 1px),linear-gradient(#ad99df15 1px,transparent 1px);background-size:9% 9%;background-position:center;mask-image:radial-gradient(ellipse closest-side,black 36%,transparent)}

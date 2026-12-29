@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Purple Industries | Responsive layout checks</title>
+<style>
+:root {color-scheme:dark;background:#111119;color:#fbfaff;font:16px/1.5 system-ui}
+body {max-width:1440px;margin:0 auto;padding:16px}
+a {color:#cebaff}
+h1 {font-size:22px}
+section {padding-block:10px}
+iframe {border:0;transform-origin:top left;background:#09090e;display:block}
+.preview {overflow:hidden;border:1px solid #3d3b49;border-radius:9px}
+p {margin:6px 0}
+</style>
+</head><body>
+<h1>Responsive layout checks</h1>
+<a href="../">Return to the portfolio</a>
+<main></main>
+<script>
+'use strict';
+const main = document.querySelector('main');
+for(const [width,height] of [[390,850],[1440,1040],[320,720],[768,1024],[1024,820]]){
+  const entry = document.createElement('section');
+  const status = document.createElement('p');
+  const wrap = document.createElement('div');
+  wrap.className = 'preview';
+  const frame = document.createElement('iframe');
+  frame.title = 'Portfolio at '+width+' pixels';
+  frame.width = width;
+  frame.height = height;
+  frame.src = '../';
+  const resize = () => {
+    const scale = Math.min(1, main.clientWidth/width);
+    frame.style.transform = 'scale('+scale+')';
+    wrap.style.width = width*scale+'px';
+    wrap.style.height = height*scale+'px';
+  };
+  frame.addEventListener('load', async () => {
+    const page = frame.contentDocument;
+    await page.fonts.ready;
+    const fits = page.documentElement.scrollWidth <= width;
+    const art = [...page.images].every(img=>img.naturalWidth);
+    const count = page.querySelectorAll('.card').length;
+    const ok = fits && art && count>0;
+    status.textContent = [width+' × '+height,ok?'Pass':'Review',fits?'Content fits':'Overflow',art?'Images loaded':'Missing image',count+' projects'].join(' · ');
+  });
+  entry.append(status,wrap);
+  main.append(entry);
+  wrap.append(frame);
+  resize();
+  window.addEventListener('resize',resize);
+}
+</script></body></html>

@@ -14,6 +14,7 @@ Purple Industries builds custom software, AI assistants and websites. The portfo
 | [Static site](docs/) | GitHub Pages source with generated HTML, search, fonts and artwork |
 | [Build](scripts/build.py) | Generates the public index and Markdown directory |
 | [Checks](scripts/check.py) | Checks generated files, local assets, category coverage, anchors and publication scope |
+| [Layout checks](https://purpleindustriesai.github.io/tests/layout.html) | Review the live site at five widths and verify image loading and project counts |
 
 ## Updating the catalog
 
