@@ -1,6 +1,6 @@
 # Purple Industries
 
-[Portfolio](https://purpleindustriesai.github.io/) · [Project index](INDEX.md) · [Catalog data](docs/projects.json) · [Services](https://purpleindustriesai.github.io/#services)
+[Change history](CHANGELOG.md) · [Portfolio](https://purpleindustriesai.github.io/) · [Project index](INDEX.md) · [Catalog data](docs/projects.json) · [Services](https://purpleindustriesai.github.io/#services)
 
 Purple Industries builds custom software, AI assistants and websites. The portfolio connects examples of client work with public software, learning labs and practical engineering guides.
 
