@@ -1,6 +1,7 @@
 """Render the static project index. Run from anywhere with Python 3."""
 from html import escape
 import json
+from hashlib import sha256
 from pathlib import Path
 import re
 from urllib.parse import urlsplit
@@ -55,5 +56,8 @@ for item in projects:
 filters = "".join(f'<button type="button" aria-pressed="{str(i==0).lower()}">{name}</button>' for i,name in enumerate(categories))
 html = (ROOT/"scripts/home.html").read_text(encoding="utf8")
 html = html.replace("@@count@@",str(len(cards))).replace("@@cards@@","".join(cards)).replace("@@filters@@",filters)
+for asset in ["assets/site.css","assets/site.js"]:
+    version = sha256((SITE/asset).read_bytes()).hexdigest()[:10]
+    html = html.replace(f'"{asset}"',f'"{asset}?v={version}"')
 (SITE/"index.html").write_text(html,encoding="utf8")
 (ROOT/"INDEX.md").write_text("# Project index\n\n| ID | Project | Category | Format | Tags |\n| --- | --- | --- | --- | --- |\n"+"\n".join(rows)+"\n",encoding="utf8")

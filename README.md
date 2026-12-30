@@ -32,4 +32,4 @@ GitHub Pages serves the docs directory on main. Search and category filtering ru
 
 ## Credits
 
-Purple Industries supplied the project work and business context. Codex, based on GPT 6, researched the public sources, wrote the website and checks, and prepared publication. OpenAI image generation produced the stack artwork. DM Sans is distributed under the [SIL Open Font License](docs/assets/fonts/OFL.txt).
+Purple Industries supplied the project work and business context. Codex, based on GPT 6, researched the public sources, wrote the website and checks, and prepared publication. The header, browser icon and link preview use the original assets from purpleindustries.us. Keep the wordmark in the header only. DM Sans is distributed under the [SIL Open Font License](docs/assets/fonts/OFL.txt).

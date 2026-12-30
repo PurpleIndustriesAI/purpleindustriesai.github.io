@@ -57,10 +57,12 @@ css = SITE/"assets/site.css"
 for url in re.findall(r"url\(([^)]+)\)",css.read_text()):
     assert (css.parent/url).is_file()
 xml.parse(SITE/"sitemap.xml")
-xml.parse(SITE/"assets/mark.svg")
-assert (SITE/"assets/stack.webp").read_bytes()[8:12] == b"WEBP"
+
+assert (SITE/"index.html").read_text().count('src="assets/purple-logo-dark.png"') == 1
+for filename in ["purple-logo-dark.png","favicon-32.png","apple-touch-icon.png","og-image.png"]:
+    assert (SITE/"assets"/filename).read_bytes().startswith(b"\x89PNG\r\n\x1a\n")
 for file in SITE.rglob("*"):
-    if not file.is_file() or file.suffix in {".webp",".woff"}:
+    if not file.is_file() or file.suffix in {".png",".woff"}:
         continue
     t = file.read_text()
     assert not re.search(r"[\w.+-]+@[\w.-]+\.[a-z]{2,}|(?<![\d.])(?:\+?1[ .-]?)?\(?[2-9]\d{2}\)?[ .-]?[2-9]\d{2}[ .-]?\d{4}(?![\d.])|/Users/|/home/|linkedin\.com/in/|tel:|mailto:",t,re.I),file

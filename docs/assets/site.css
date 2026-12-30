@@ -15,9 +15,11 @@ svg{height:1.12em;width:1.12em;stroke:currentColor;fill:none;stroke-width:1.8;st
 header{border-bottom:var(--line);position:relative;z-index:5}
 .topbar,nav,.brand,.actions,.button,.toolbar,.cardtop,.tags,.filters,.search,footer .wrap,.eyebrow,summary{display:flex;align-items:center}
 .topbar{justify-content:space-between;height:82px}
-.brand{font-size:22px;letter-spacing:-.05em;font-weight:700;gap:12px;white-space:nowrap}
+
+.brand img{display:block;width:clamp(172px,19vw,238px);height:auto}
+.copyright{margin-right:auto;color:var(--muted);font-size:15px}
 nav{gap:40px;margin-left:auto;margin-right:46px}
-nav a,footer a:not(.brand){color:#d0cdd9;font-size:15px}
+nav a,footer a{color:#d0cdd9;font-size:15px}
 nav a:hover,footer a:hover,.services a:hover{color:var(--accent)}
 .button{font-size:16px;display:inline-flex;gap:13px;padding:0 23px;min-height:52px;letter-spacing:-.015em;font-weight:700;border-radius:10px;justify-content:center;border:1px solid #383642;background:#15151cac;transition:background .2s,border-color .2s,transform .2s}
 .button:hover{border-color:#747183;background:#23222d;transform:translateY(-2px)}
@@ -26,27 +28,20 @@ nav a:hover,footer a:hover,.services a:hover{color:var(--accent)}
 .primary:hover{background:#733fdf;border-color:#b795fc}
 .secondary svg{width:20px;height:20px}
 .menu{display:none}
-.hero{isolation:isolate;position:relative;overflow:hidden;border-bottom:var(--line);background:radial-gradient(ellipse 52% 90% at 75% 50%,#24143e70,transparent 82%),linear-gradient(110deg,#0b0a11,var(--bg))}
-.stage{position:relative;display:flex;align-items:center;min-height:clamp(500px,42vw,630px);padding:76px 0}
-.intro{position:relative;z-index:1;max-width:63%}
+
 p,h1,h2,h3{margin:0}
 .eyebrow,.kind{font:600 12px/1.5 ui-monospace,'Courier New',monospace;letter-spacing:.13em;text-transform:uppercase;color:var(--accent)}
 .eyebrow{gap:13px;margin-bottom:22px}
 .eyebrow:before{content:"";width:28px;height:2px;background:#af81ff}
 h1,h2,h3{font-weight:700;text-wrap:balance;line-height:1.09}
-h1{font-size:clamp(50px,5.92vw,82px);letter-spacing:-.067em;line-height:1.04}
-h1 span{background:linear-gradient(100deg,#d1b8ff 4%,#b58aff 57%,#9d70fa);background-clip:text;color:transparent}
-.lead{font-size:clamp(18px,1.42vw,21px);line-height:1.57;letter-spacing:-.014em;color:#c1bfce;margin:24px 0 34px;max-width:min(92%,510px)}
-.actions{gap:14px;flex-wrap:wrap}
-.art{position:absolute;right:-2.5%;width:46%;top:50%;transform:translateY(-50%);aspect-ratio:1;mix-blend-mode:screen;pointer-events:none}
-.art img{display:block;width:100%;height:auto;position:relative;mix-blend-mode:screen;mask-image:radial-gradient(ellipse closest-side,black 86%,transparent 99%)}
-.art:before,.gridlines{content:"";position:absolute;inset:-15%}
-.art:before{background:radial-gradient(ellipse closest-side,#6721cf4f,#5b19c623 56%,transparent 94%)}
-.gridlines{background-image:linear-gradient(90deg,#ad99df15 1px,transparent 1px),linear-gradient(#ad99df15 1px,transparent 1px);background-size:9% 9%;background-position:center;mask-image:radial-gradient(ellipse closest-side,black 36%,transparent)}
-.art i{position:absolute;left:9%;top:15%;background:#c8a6fd88;height:1px;width:11px}
-.art i:after{content:"";display:block;transform:rotate(90deg);height:100%;background:inherit}
-.art i:nth-of-type(even){left:auto;right:9%}
-.art i:nth-of-type(n+3){top:85%}
+
+.hero{border-bottom:var(--line);background:radial-gradient(ellipse at 50% -25%,#211532 0%,transparent 75%)}
+.stage{text-align:center;padding:clamp(62px,6vw,94px) 0}
+h1{font-size:clamp(42px,5.45vw,76px);letter-spacing:-.06em;line-height:1.08}
+h1 span{color:#b78bff}
+.lead{font-size:clamp(18px,1.52vw,21px);line-height:1.55;letter-spacing:-.013em;color:#c1bfce;margin:21px auto 31px;max-width:670px;text-wrap:balance}
+.actions{justify-content:center;gap:14px;flex-wrap:wrap}
+
 .section{padding:84px 0}
 #projects{padding-top:56px}
 h2{font-size:clamp(34px,3.15vw,48px);letter-spacing:-.055em}
@@ -95,30 +90,25 @@ details:first-child{padding-top:0}
 .contact{background:radial-gradient(ellipse at 15% 110%,#301950,transparent 80%),#0f0c17}
 .contact p:not(.eyebrow){max-width:565px;color:#cdc6de;margin:19px 0 30px}
 footer .wrap{padding:36px 0;gap:28px}
-footer .brand{margin-right:auto;font-size:18px}
+
 footer a svg{width:14px}
 @media(max-width:1020px){
   .wrap{width:90%}
   .topbar{height:74px}
   .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .lead{font-size:17px;max-width:87%}
-  .stage{min-height:465px;padding:64px 0}
+
   nav{gap:24px;margin-right:26px}
-  .art{right:-4%}
+
   .section{padding:66px 0}
   .button:not(.compact){padding:0 17px}
 }
 @media(max-width:790px){
-  .brand{font-size:19px;gap:8px}
-  .brand img{width:30px}
+
   nav{margin:0;gap:16px}
   nav a{font-size:14px}
-  .stage{padding:52px 0;min-height:420px}
-  .intro{max-width:65%}
-  h1{font-size:6.25vw}
+
   .card{padding:21px}
-  .art{right:-5%}
-  .lead{font-size:16px}
+
   .button:not(.compact){min-height:48px;font-size:15px;gap:8px}
   .split{grid-template-columns:1fr;gap:32px}
   .split>div:first-child p:not(.eyebrow){max-width:540px}
@@ -130,14 +120,17 @@ footer a svg{width:14px}
   .menu{display:flex;align-items:center;justify-content:center;width:32px;min-height:44px;font-size:22px}
   nav{width:100%;order:4;justify-content:space-around;padding:12px 0 18px}
   .js nav:not(.open){display:none}
-  .stage{display:block;padding:46px 0 8px}
-  .intro{max-width:none}
-  h1{font-size:clamp(34px,10.65vw,63px);letter-spacing:-.063em}
+
   .eyebrow{font-size:11px;margin-bottom:17px}
-  .lead{font-size:17px;max-width:460px;margin:19px 0 24px}
+
+  .brand img{width:clamp(143px,45vw,195px)}
+  .copyright{width:100%}
+  .stage{padding:48px 0}
+  h1{font-size:clamp(34px,9vw,54px)}
+  .lead{font-size:17px;margin:17px auto 25px;max-width:460px}
   .actions{gap:10px}
   .button:not(.compact){font-size:14px;padding:0 15px}
-  .art{position:relative;transform:none;inset:auto;width:min(93%,375px);margin:8px auto 0}
+
   .section,#projects{padding:44px 0}
   .toolbar{align-items:flex-start;flex-direction:column}
   .search{width:100%;height:46px}
@@ -151,11 +144,10 @@ footer a svg{width:14px}
   .split p:not(.eyebrow),.contact p:not(.eyebrow){font-size:17px}
   .story p:first-child:not(.eyebrow),summary{font-size:20px}
   footer .wrap{flex-wrap:wrap;gap:14px 20px}
-  footer .brand{width:100%}
+
 }
 @media(max-width:390px){
-  .brand{font-size:17px;gap:7px}
-  .brand img{width:26px}
+
   .topbar .compact{margin-right:6px;font-size:12px;padding:0 8px}
   .compact svg{display:none}
   .actions .button:not(.compact){padding:0 10px;font-size:13px;gap:7px}
